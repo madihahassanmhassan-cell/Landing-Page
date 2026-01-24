@@ -1,0 +1,51 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.body{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  background-color:lightpink;
+}
+
+.nav-link{
+    color: white !important;
+}
+.brand-name {
+  color: #ffffff !important;   
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+.brand-name span {
+  color: #ffb703;           
+}
+
+.c-item{
+  height: 480px !important;
+}
+.c-img{
+  height: 100%;
+  object-fit: cover;
+  filter:brightness(0.6);
+}
+.card-img-cover{
+  width: 80%;
+   height: 150px;      
+  object-fit: cover;    
+  border-radius: 8px;   
+  transition: transform 0.3s; 
+}
+.btn-orange{
+
+  background-color: #ffb703 !important;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 30px;font-weight: bold;
+}
+.btn-orange:hover{
+  background-color: #e65c00 !important;
+}
